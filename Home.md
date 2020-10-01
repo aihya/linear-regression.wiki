@@ -1,17 +1,18 @@
 Welcome to the linear-regression wiki!
 
 ### Import linear regression model from linear_regression.py
-**Input[2]: from linear_regression import LinearRegression**
+`Input[2]: from linear_regression import LinearRegression`
 
 ### Suppose you use the Boston Housing data from scikit-learn library.
-**Input[1]: from sklearn.datasets import load_boston**
+`Input[1]: from sklearn.datasets import load_boston`
 
 ### Load data.
-**Input[3]: data = load_boston()**
+`Input[3]: data = load_boston()`
 
 ### Preview data.
-**Input[4]: data
-**Ouput[1]: {
+`Input[4]: data`
+
+`Ouput[1]: {
 'data': array([[6.3200e-03, 1.8000e+01, 2.3100e+00, ..., 1.5300e+01, 3.9690e+02,
         4.9800e+00],
        [2.7310e-02, 0.0000e+00, 7.0700e+00, ..., 1.7800e+01, 3.9690e+02,
@@ -71,25 +72,24 @@ Welcome to the linear-regression wiki!
        29.8, 13.8, 13.3, 16.7, 12. , 14.6, 21.4, 23. , 23.7, 25. , 21.8,
        20.6, 21.2, 19.1, 20.6, 15.2,  7. ,  8.1, 13.6, 20.1, 21.8, 24.5,
        23.1, 19.7, 18.3, 21.2, 17.5, 16.8, 22.4, 20.6, 23.9, 22. , 11.9])
-}
-**
+}`
 
-**Input[5]: model = LinearRegression()**
+`Input[5]: model = LinearRegression()`
 
 ### If the dimensions of your data is higher then 1000, you can use the default "lr" and "iters" arguments or set yours.
 ### When data dimensions are higher then 1000, the model uses a gradient descent to fit the weights(parameters).
-**Input[6]: model.fit(data.data, data.target, lr=0.9, iters=1000)**
+`Input[6]: model.fit(data.data, data.target, lr=0.9, iters=1000)`
 
 ### Fit the data using LinearRegression.fit methode (data dimensions lower than 1000)
 ### "lr" and "iters" are ignored and the model uses the Normal Equation to fit the weights(parameters).
-**Input[6]: model.fit(data.data, data.target)**
+`Input[6]: model.fit(data.data, data.target)`
 
 ### When the fitting is complete, you can get the weights(parameters) by calling:
-**Input[7]: model.weights**
+`Input[7]: model.weights`
 
-**Output[2]: array([ 3.64594884e+01, -1.08011358e-01,  4.64204584e-02,  2.05586264e-02,
+`Output[2]: array([ 3.64594884e+01, -1.08011358e-01,  4.64204584e-02,  2.05586264e-02,
         2.68673382e+00, -1.77666112e+01,  3.80986521e+00,  6.92224641e-04,
        -1.47556685e+00,  3.06049479e-01, -1.23345939e-02, -9.52747232e-01,
-        9.31168327e-03, -5.24758378e-01])**
+        9.31168327e-03, -5.24758378e-01])`
 
 ### You can use the LinearRegression.predict to do bulk prediction.
