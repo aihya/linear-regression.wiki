@@ -1,6 +1,6 @@
 Welcome to the linear-regression wiki!
 
-### Import linear regression model from linear_regression.py
+Import linear regression model from linear_regression.py
 `Input[1]: from linear_regression import LinearRegression`
 
 ### Suppose you use the Boston Housing data from scikit-learn library.
