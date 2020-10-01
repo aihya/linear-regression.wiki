@@ -1,10 +1,10 @@
 Welcome to the linear-regression wiki!
 
 ### Import linear regression model from linear_regression.py
-`Input[2]: from linear_regression import LinearRegression`
+`Input[1]: from linear_regression import LinearRegression`
 
 ### Suppose you use the Boston Housing data from scikit-learn library.
-`Input[1]: from sklearn.datasets import load_boston`
+`Input[2]: from sklearn.datasets import load_boston`
 
 ### Load data.
 `Input[3]: data = load_boston()`
